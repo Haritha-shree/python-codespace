@@ -1,3 +1,0 @@
-text="python"
-reversed_text=text[::-1]
-print(reversed{_text})
